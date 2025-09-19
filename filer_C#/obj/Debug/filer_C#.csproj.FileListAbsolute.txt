@@ -1,0 +1,8 @@
+C:\Users\garaa\source\repos\filer_C#\filer_C#\bin\Debug\filer_C#.exe.config
+C:\Users\garaa\source\repos\filer_C#\filer_C#\bin\Debug\filer_C#.exe
+C:\Users\garaa\source\repos\filer_C#\filer_C#\bin\Debug\filer_C#.pdb
+C:\Users\garaa\source\repos\filer_C#\filer_C#\obj\Debug\filer_C#.csproj.AssemblyReference.cache
+C:\Users\garaa\source\repos\filer_C#\filer_C#\obj\Debug\filer_C#.csproj.CoreCompileInputs.cache
+C:\Users\garaa\source\repos\filer_C#\filer_C#\obj\Debug\filer_C#.exe
+C:\Users\garaa\source\repos\filer_C#\filer_C#\obj\Debug\filer_C#.pdb
+C:\Users\garaa\source\repos\filer_C#\filer_C#\obj\Debug\filer_C#.exe.config
